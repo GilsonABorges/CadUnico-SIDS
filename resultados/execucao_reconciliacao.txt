@@ -1,0 +1,11 @@
+data_hora=2026-12-26T18:05:31.722195400
+java=21.0.13.1
+sistema=Windows 11 10.0
+processadores=16
+memoria_max_mb=3072
+comando=reconciliacao
+rodadas=30
+duracao_s=30
+familias=441000
+alteracoes_por_s=50
+fracao_repeticao=0.3

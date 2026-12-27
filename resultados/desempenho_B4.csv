@@ -1,0 +1,6 @@
+cenario;modo;cache_ttl_ms;circuit_breaker;consumidores;rps_por_consumidor;falha;requisicoes;sucesso_pct;contingencia_pct;erro_pct;cache_pct;desatualizado_pct;latencia_p50_ms;latencia_p95_ms;latencia_p99_ms;vazao_rps;chamadas_provedor;chamadas_provedor_por_s;recusadas_por_limite;aberturas_cb
+B4_1_consumidor;UNICA;0;true;1;20;nenhuma;600;100.000;0.000;0.000;0.000;0.000;48.476;52.439;54.029;19.995;600;19.995;0;0
+B4_5_consumidores;UNICA;0;true;5;20;nenhuma;3000;100.000;0.000;0.000;0.000;0.000;47.637;51.865;53.380;99.996;3000;99.996;0;0
+B4_10_consumidores;UNICA;0;true;10;20;nenhuma;6000;50.467;49.533;0.000;0.000;0.050;31.963;50.344;51.783;199.968;6000;199.968;2972;0
+B4_20_consumidores;UNICA;0;true;20;20;nenhuma;12000;25.475;74.525;0.000;0.000;0.100;1.999;51.092;54.052;399.901;12000;399.901;8943;0
+B4_20_consumidores_cache_30s;UNICA;30000;true;20;20;nenhuma;12000;35.350;64.650;0.000;9.775;0.050;1.956;51.476;53.287;399.824;10827;360.742;7758;0

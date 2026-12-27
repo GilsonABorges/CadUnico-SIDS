@@ -1,0 +1,4 @@
+cenario;fracao_recentes;rodadas;consultas_media;pct_consultas_com_divergencia;divergencias_registradas_media;pct_consolidadas;dias_medios_ate_consolidacao;registros_presos_media;pct_presos_detectados;dias_medios_ate_deteccao;alarmes_com_data_media;pct_alarmes_verdadeiros_com_data;alarmes_sem_data_media;pct_alarmes_falsos_sem_data
+C1_ao_acaso;0.000;30;184539.133;5.933;10725.233;97.415;16.350;1571.233;15.676;90.867;277.200;100.000;1533.300;81.745
+C2_rma_2024;0.106;30;184539.133;13.956;24538.067;98.618;17.102;1571.233;19.138;67.506;339.133;100.000;3323.333;89.797
+C3_estresse;0.500;30;184539.133;43.793;69309.600;99.242;17.782;1571.233;30.755;29.707;525.333;100.000;9651.900;94.675

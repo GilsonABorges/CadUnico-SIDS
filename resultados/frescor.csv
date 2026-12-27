@@ -1,0 +1,7 @@
+mecanismo;alteracoes;minimo_dias;mediana_dias;media_dias;p95_dias;maximo_dias;percentual_ate_1_dia
+lote_atraso_0d;9797810;0.042;23.460;20.177;33.960;35.000;2.693
+lote_atraso_7d;9797810;7.042;30.460;27.177;40.960;42.000;0.000
+lote_atraso_15d;9797810;15.042;38.460;35.177;48.960;50.000;0.000
+arquivo_diario;9797810;0.292;0.730;0.748;1.190;1.292;85.945
+api_sempre_disponivel;9797810;0.000;0.000;0.000;0.000;0.000;100.000
+api_indisponivel_na_janela;9797810;0.000;0.000;0.740;3.080;3.500;69.810

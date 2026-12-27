@@ -1,0 +1,16 @@
+cenario;modo;cache_ttl_ms;circuit_breaker;consumidores;rps_por_consumidor;falha;requisicoes;sucesso_pct;contingencia_pct;erro_pct;cache_pct;desatualizado_pct;latencia_p50_ms;latencia_p95_ms;latencia_p99_ms;vazao_rps;chamadas_provedor;chamadas_provedor_por_s;recusadas_por_limite;aberturas_cb
+B1_unica_normal;UNICA;0;true;1;50;nenhuma;1500;100.000;0.000;0.000;0.000;0.000;47.434;51.656;53.401;49.928;1500;49.928;0;0
+B1_separada_normal;SEPARADA;0;true;1;50;nenhuma;1500;100.000;0.000;0.000;0.000;0.000;48.896;53.534;55.257;49.939;1500;49.939;0;0
+B2_cache_desligado;UNICA;0;true;1;50;nenhuma;1500;100.000;0.000;0.000;0.000;0.000;46.940;50.086;51.699;49.939;1500;49.939;0;0
+B2_cache_5s;UNICA;5000;true;1;50;nenhuma;1500;100.000;0.000;0.000;6.467;0.000;47.731;50.608;51.344;49.953;1403;46.722;0;0
+B2_cache_30s;UNICA;30000;true;1;50;nenhuma;1500;100.000;0.000;0.000;15.733;0.000;47.598;50.737;51.730;49.932;1264;42.076;0;0
+B3_queda_sem_cb;UNICA;0;false;1;50;queda;1500;66.667;33.333;0.000;0.000;0.000;36.133;49.684;51.311;49.947;1500;49.947;0;0
+B3_queda_com_cb;UNICA;0;true;1;50;queda;1500;65.933;34.067;0.000;0.000;0.000;46.519;49.092;50.363;49.937;999;33.258;0;5
+B3_lentidao_sem_cb;UNICA;0;false;1;50;lentidao;1500;68.200;31.800;0.000;0.000;0.200;49.032;801.195;804.155;49.936;1500;49.936;0;0
+B3_lentidao_com_cb;UNICA;0;true;1;50;lentidao;1500;59.400;40.600;0.000;0.000;0.000;35.045;48.886;807.383;49.946;939;31.266;0;4
+B3_queda_separada_com_cb;SEPARADA;0;true;1;50;queda;1500;66.133;33.867;0.000;0.000;0.067;36.919;50.422;51.903;49.972;1002;33.382;0;5
+B4_1_consumidor;UNICA;0;true;1;20;nenhuma;600;100.000;0.000;0.000;0.000;0.000;47.683;49.077;49.871;19.999;600;19.999;0;0
+B4_5_consumidores;UNICA;0;true;5;20;nenhuma;3000;100.000;0.000;0.000;0.000;0.000;47.480;49.628;50.541;99.994;3000;99.994;0;0
+B4_10_consumidores;UNICA;0;true;10;20;nenhuma;6000;100.000;0.000;0.000;0.000;0.000;48.369;50.398;52.959;199.979;6000;199.979;0;0
+B4_20_consumidores;UNICA;0;true;20;20;nenhuma;12000;100.000;0.000;0.000;0.000;0.000;47.771;51.667;54.628;399.858;12000;399.858;0;0
+B4_20_consumidores_cache_30s;UNICA;30000;true;20;20;nenhuma;12000;100.000;0.000;0.000;27.725;0.000;46.943;50.539;52.948;399.945;8673;289.060;0;0
